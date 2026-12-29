@@ -1,0 +1,19 @@
+{
+  "name": "Pan de Barrio",
+  "type": "Bakery",
+  "language": "es",
+  "headline": "Pan fresco desde las seis de la mañana",
+  "intro": "Panadería de ejemplo. Hacemos pan de masa madre, almojábanas y tortas por encargo.",
+  "phone": "+573000000000",
+  "street": "Calle de ejemplo 12",
+  "city": "Bogotá",
+  "country": "CO",
+  "url": "https://example.com/pan-de-barrio/",
+  "color": "#8a3b12",
+  "services": [
+    { "name": "Pan del día", "text": "Sale del horno a las 6:00 y a las 15:00." },
+    { "name": "Tortas por encargo", "text": "Pídela con dos días de tiempo." },
+    { "name": "Desayunos", "text": "Café, huevos y pan caliente en la mesa." }
+  ],
+  "hours": { "1": ["06:00", "19:00"], "2": ["06:00", "19:00"], "3": ["06:00", "19:00"], "4": ["06:00", "19:00"], "5": ["06:00", "20:00"], "6": ["07:00", "20:00"] }
+}
